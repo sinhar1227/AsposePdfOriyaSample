@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsposePdfOriyaSample", "AsposePdfOriyaSample.csproj", "{F48566A0-A5E8-BC88-C7E3-1A9D31EFF92B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F48566A0-A5E8-BC88-C7E3-1A9D31EFF92B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F48566A0-A5E8-BC88-C7E3-1A9D31EFF92B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F48566A0-A5E8-BC88-C7E3-1A9D31EFF92B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F48566A0-A5E8-BC88-C7E3-1A9D31EFF92B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69B9CAA3-3F2E-4671-9215-AEAB5FC5161C}
+	EndGlobalSection
+EndGlobal
